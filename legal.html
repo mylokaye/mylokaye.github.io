@@ -55,7 +55,7 @@
             "name": "Privacy and Terms | Mylo Kaye",
             "description": "Privacy and terms for mylokaye.me, its tools, and services.",
             "isPartOf": { "@id": "https://mylokaye.me/#website" },
-            "dateModified": "2026-10-29",
+            "dateModified": "2026-12-14",
             "breadcrumb": {
               "@type": "BreadcrumbList",
               "itemListElement": [
@@ -74,13 +74,13 @@
     <main class="relative z-10 mx-auto flex min-h-screen max-w-[1120px] flex-col gap-8 px-5 py-7 lg:px-10">
       <nav class="sticky top-4 z-50 flex flex-col gap-4 rounded-lg border border-white/10 bg-[#0b1020]/95 p-3 shadow-sm backdrop-blur-[18px] sm:flex-row sm:items-center sm:justify-between" aria-label="Primary navigation">
         <a href="/" class="focus-ring inline-flex items-center gap-3 rounded-md" aria-label="Mylo Kaye home"><img src="/assets/img/logos/logo.png" width="1038" height="269" alt="Mylo Kaye" class="h-10 w-auto"></a>
-        <div class="flex flex-wrap items-center gap-2"><a class="focus-ring rounded-md px-3 py-2 text-sm font-bold text-muted transition hover:bg-white/10 hover:text-white" href="/">Home</a><a class="focus-ring rounded-md px-3 py-2 text-sm font-bold text-muted transition hover:bg-white/10 hover:text-white" href="/about/">About</a><a class="focus-ring inline-flex h-10 items-center justify-center rounded-lg border border-accent bg-accent px-4 text-sm font-bold text-[#061014] shadow-control transition hover:bg-cyan-200" href="/form-debugger/">Form Debugger</a></div>
+        <div class="flex flex-wrap items-center gap-2"><a class="focus-ring rounded-md px-3 py-2 text-sm font-bold text-muted transition hover:bg-white/10 hover:text-white" href="/">Home</a><a class="focus-ring rounded-md px-3 py-2 text-sm font-bold text-muted transition hover:bg-white/10 hover:text-white" href="/about/">About</a><a class="focus-ring inline-flex h-10 items-center justify-center rounded-lg border border-accent bg-accent px-4 text-sm font-bold text-[#061014] shadow-control transition hover:bg-cyan-200" href="/dynamic-debugger/">Dynamic Debugger</a></div>
       </nav>
 
       <header class="grid gap-5 pt-12">
         <p class="font-mono text-sm font-semibold uppercase text-accent">Privacy &amp; terms</p>
         <h1 class="max-w-4xl text-[clamp(2.5rem,2.84vw,3rem)] font-extrabold leading-[0.98] text-white">Clear privacy information and terms for this website and its tools.</h1>
-        <p class="max-w-3xl text-base font-medium leading-7 text-slate-300 md:text-lg">Privacy information covers the website, Dynamics 365 Form Debugger, and Manchester Tram Times. Terms below apply specifically to Dynamics 365 Email Studio.</p>
+        <p class="max-w-3xl text-base font-medium leading-7 text-slate-300 md:text-lg">Privacy information covers the website, Dynamic Debugger, and Manchester Tram Times. Terms below apply specifically to Dynamics 365 Email Studio.</p>
       </header>
 
       <div class="grid gap-5 lg:grid-cols-[260px_minmax(0,1fr)]">
@@ -91,7 +91,7 @@
             <a class="focus-ring rounded-lg border border-line bg-white/10 px-4 py-3 text-sm font-bold text-white transition hover:border-accent hover:text-accent" href="#terms">Terms</a>
           </nav>
           <p class="mt-5 font-mono text-xs font-semibold uppercase text-muted">Last updated</p>
-          <p class="mt-2 text-2xl font-extrabold text-white">29 October 2026</p>
+          <p class="mt-2 text-2xl font-extrabold text-white">14 December 2026</p>
         </aside>
 
         <div class="grid gap-5">
@@ -102,31 +102,28 @@
           <h3>Third-party links and fonts</h3>
           <p>The site links to GitHub, LinkedIn, browser stores, and hosted project pages. Those destinations apply their own privacy terms. Typography uses system fonts, so visiting this site does not require a font request to Google.</p>
 
-          <h2 id="extension-privacy" class="scroll-mt-32">Dynamics 365 Form Debugger privacy</h2>
-          <p>Dynamics 365 Form Debugger is a dependency-free Chrome and Microsoft Edge extension for testing Dynamics 365 Customer Insights - Journeys forms. The extension does not collect, store, transmit, or share form values, browsing history, credentials, or telemetry.</p>
-
-          <h3>What the extension does</h3>
-          <ul>
-            <li>Applies <code>#d365mkt-nocache</code> on supported Dynamics asset URLs while extension features are enabled.</li>
-            <li>Reads the active Dynamics Form ID from the current page and shows it only in the popup.</li>
-            <li>Renders editable debug copies of hidden Dynamics fields while keeping the original controls in place.</li>
-            <li>Synchronises edits to the original control so the host form can submit them through its normal process.</li>
-          </ul>
-
+          <h2 id="extension-privacy" class="scroll-mt-32">Dynamic Debugger privacy</h2>
+          <h3>Local form inspection</h3>
+          <p>The extension reads the detected Dynamics Form ID and displays it in its side panel. It inspects controls within the first detected Dynamics form container and creates editable debug copies of hidden controls. These operations happen in the current page session. It does not collect or transmit form data to a developer-operated service, retain form IDs or values, or record browsing history, credentials, or telemetry.</p>
+          <p>Editing a debug copy updates the original form control. If you submit the website's form, that website may transmit the edited value through its normal submission process. The website controls that submission and applies its own privacy terms.</p>
+          <h3>Bulk lookup</h3>
+          <p>Fill lists editable Dynamics CRM pickers and Journeys lookups on HTTPS pages, including forms embedded by third-party sites. The host page can read names entered into its lookup fields. Names pass from the side panel to the active tab’s extension script when you choose Populate. Populate compares existing selections and suggestions and enters pasted names into the selected picker. Dynamics can transmit searches under its own privacy terms before saving. The latest result for the tab remains in memory for the side panel until dismissed, replaced, disabled or the document is unloaded. The extension keeps the list in memory, never logs it and does not send it to another service.</p>
+          <h3>Cache bypass and page URLs</h3>
+          <p>While enabled, the extension automatically adds the <code>#d365mkt-nocache</code> marker on HTTPS pages at <code>mkt.dynamics.com</code> and its subdomains. It reads the relevant tab URL to manage this marker and show its state in the side panel. URLs and browsing history are not retained or transmitted by the extension. The marker tells the Dynamics form loader to bypass its form cache; it does not disable all browser caching.</p>
           <h3>Local storage</h3>
-          <p>The extension stores only its enabled or disabled preference through <code>chrome.storage.local</code>. It does not persist form IDs, form values, page content, or submission data.</p>
-
-          <h3>Permissions and site access</h3>
+          <p>The extension stores one enabled/disabled preference through <code>chrome.storage.local</code>. The preference stays in the browser's local extension storage and is not sent to a server. Form values, page content, Form IDs, and submission data are not persisted. Uninstalling the extension removes its local extension storage.</p>
+          <h3>Permissions</h3>
           <ul>
-            <li><code>activeTab</code> allows the popup to request the detected Form ID from the current tab.</li>
+            <li><code>scripting</code> lets Detect read the Form ID on Refresh if the content script is absent. It also lets Fill reconnect the packaged scripts when you select Refresh on an already-open HTTPS form tab. It uses existing site access and does not reload the page.</li>
+            <li><code>sidePanel</code> displays extension controls alongside the active tab without granting additional website access.</li>
+            <li><code>activeTab</code> lets the invoked side panel read the active tab URL and request the detected Form ID or open Bulk lookup.</li>
             <li><code>storage</code> remembers whether extension features are enabled.</li>
-            <li><code>*://*.dynamics.com/*</code> access allows supported Dynamics asset URLs to receive cache bypass.</li>
-            <li><code>&lt;all_urls&gt;</code> content-script access allows detection when Dynamics forms are embedded on third-party websites. Inspection is limited to detected Dynamics form containers.</li>
+            <li><code>*://*.dynamics.com/*</code> host access lets the service worker read supported tab URLs and manage the cache-bypass marker. Automatic URL changes are limited to the HTTPS Marketing-domain family.</li>
+            <li><code>&lt;all_urls&gt;</code> content-script access supports Dynamics forms embedded by script on third-party websites. Journeys form inspection is limited to a detected Dynamics form container, rather than unrelated controls throughout a page. Cross-origin iframe forms are not inspected through their host page.</li>
           </ul>
-          <p>Edited values may be transmitted by the website hosting the form only if you choose to submit that form. That submission is controlled by the host website, not by this extension.</p>
-
-          <h3>Stores, source, and support</h3>
-          <p>Install the extension from the <a href="https://chromewebstore.google.com/detail/dynamics-365-form-debugge/kdhnliicfgopcijgepghgohnhafphohf" target="_blank" rel="noopener noreferrer">Chrome Web Store</a> or <a href="https://microsoftedge.microsoft.com/addons/detail/dynamics-365-form-debugge/ceoaoafhphcpdokfdfkiilmndbepbbec" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons</a>. Its source and change history are available in the <a href="https://github.com/mylokaye/Form-Debugger-D365" target="_blank" rel="noopener noreferrer">Form-Debugger-D365 repository</a>.</p>
+          <h3>External sites</h3>
+          <p>The extension has no analytics, advertising, remote executable code, or developer-operated data-collection endpoint. Selecting Open support in Settings opens <code>https://mylokaye.me</code> in a browser tab. The website then receives an ordinary browser visit under its own privacy policy; the extension does not attach form values or Form IDs to that link.</p>
+          <p>Install the extension from the <a href="https://chromewebstore.google.com/detail/dynamics-365-form-debugge/kdhnliicfgopcijgepghgohnhafphohf" target="_blank" rel="noopener noreferrer">Chrome Web Store</a> or <a href="https://microsoftedge.microsoft.com/addons/detail/dynamics-365-form-debugge/ceoaoafhphcpdokfdfkiilmndbepbbec" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons</a>. Its source and change history are available in the <a href="https://github.com/mylokaye/Dynamic-Debugger" target="_blank" rel="noopener noreferrer">Dynamic Debugger repository</a>.</p>
 
           <h2 id="manchester-tram-times-privacy" class="scroll-mt-32">Manchester Tram Times privacy</h2>
           <p>Manchester Tram Times lets you check real-time Manchester Metrolink tram departures across all 99 stations, view disruptions, and check how busy your next tram is expected to be.</p>
@@ -148,7 +145,7 @@
           <p>For privacy questions, contact Mylo Kaye through <a href="mailto:mylo@mylokaye.com">mylo@mylokaye.com</a>, <a href="https://www.linkedin.com/in/mylo-kaye/" target="_blank" rel="noopener noreferrer">LinkedIn</a>, or the relevant public GitHub repository. This page will be updated when website or extension behaviour materially changes.</p>
 
           <h2>Trademarks</h2>
-          <p>Dynamics 365, Google Chrome, and Microsoft Edge are trademarks of their respective owners. Dynamics 365 Form Debugger is an independent tool and is not affiliated with, endorsed by, or sponsored by Microsoft Corporation or Google.</p>
+          <p>Dynamics 365, Google Chrome, and Microsoft Edge are trademarks of their respective owners. Dynamic Debugger is an independent tool and is not affiliated with, endorsed by, or sponsored by Microsoft Corporation or Google.</p>
         </article>
 
         <article id="terms" class="policy-copy scroll-mt-32 rounded-lg border border-white/15 bg-panelStrong p-5 shadow-soft backdrop-blur-[18px] md:p-8">

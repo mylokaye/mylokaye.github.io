@@ -25,9 +25,9 @@ An overview of current Dynamics 365 Customer Insights tools and practical guides
 
 Professional background, scope of work, and contact options for Mylo Kaye.
 
-### Form Debugger — https://mylokaye.me/form-debugger/
+### Dynamic Debugger — https://mylokaye.me/dynamic-debugger/
 
-A dependency-free Chrome and Microsoft Edge extension for testing Dynamics 365 Customer Insights - Journeys forms. It supports cache bypass, Form ID inspection, and editable debug copies of hidden form fields. Source: https://github.com/mylokaye/Form-Debugger-D365.
+Use Dynamic Debugger in Chrome or Edge to inspect Dynamics 365 Customer Insights – Journeys forms and fill CRM or Journeys lookups from a spreadsheet column. In version 2.0.16, Detect shows the Form ID, exposes editable hidden fields and reports cache bypass. Fill keeps existing selections and skips duplicates. Dynamics may receive searches before saving. Source: https://github.com/mylokaye/Dynamic-Debugger.
 
 ### Form Studio — https://mylokaye.me/d365-form-skill/
 
@@ -47,7 +47,7 @@ Portable plugins for project delivery, plugin authoring, web development, and Ja
 
 ### Privacy and terms — https://mylokaye.me/legal.html
 
-Privacy information for the website, Dynamics 365 Form Debugger, and Manchester Tram Times, plus terms for Dynamics 365 Email Studio.
+Privacy information for the website, Dynamic Debugger, and Manchester Tram Times, plus terms for Dynamics 365 Email Studio.
 
 - Dynamics 365 Email Studio: https://mylokaye.me/d365-email-studio/ — Edit and translate existing Dynamics 365 email HTML with protected markup and local structural validation.
 

@@ -6,7 +6,7 @@ Static source for [mylokaye.me](https://mylokaye.me/), a portfolio of Dynamics 3
 
 - `/` — portfolio overview
 - `/about/` — author profile and expertise
-- `/form-debugger/` — Form Debugger product page
+- `/dynamic-debugger/` — Dynamic Debugger product page
 - `/d365-form-skill/` — Form Studio page
 - `/pattens/` — Pattens project page
 - `/html-preview/` — VS HTML Preview project page

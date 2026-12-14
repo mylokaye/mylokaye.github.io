@@ -7,12 +7,12 @@ const origin = "https://mylokaye.me";
 const pages = [
   "index.html",
   "about/index.html",
-  "form-debugger/index.html",
+  "dynamic-debugger/index.html",
   "d365-form-skill/index.html",
   "pattens/index.html",
   "html-preview/index.html",
   "foundations/index.html",
-  "privacy.html",
+  "legal.html",
   "d365-email-studio/index.html",
   "d365-email-studio/support/index.html",
   "d365-email-studio/privacy/index.html",
@@ -21,6 +21,18 @@ const pages = [
 
 const failures = [];
 const canonicalUrls = [];
+
+for (const [file, target] of [
+  ["privacy.html", "/legal.html#privacy"],
+  ["form-debugger/index.html", "/dynamic-debugger/"],
+]) {
+  const html = readFileSync(join(root, file), "utf8");
+  if (!html.includes(`http-equiv="refresh" content="0; url=${target}"`) ||
+      !html.includes(`href="${target}"`) ||
+      !html.includes(`rel="canonical" href="${origin}${target.split("#")[0]}"`)) {
+    fail(file, `expected redirect, fallback link and canonical for ${target}`);
+  }
+}
 
 for (const asset of [
   "assets/css/site.css",
@@ -130,7 +142,7 @@ const repositoryText = [
   readFileSync(join(root, "llms.txt"), "utf8"),
   llmsFull,
 ].join("\n");
-for (const retiredName of ["D365-CIJ-Form-Debugger", "Pattens-basic", "forms-v2"]) {
+for (const retiredName of ["D365-CIJ-Form-Debugger", "Form-Debugger-D365", "Form Debugger", "/form-debugger/", "Pattens-basic", "forms-v2"]) {
   if (repositoryText.includes(retiredName)) fail("site content", `contains retired project reference ${retiredName}`);
 }
 

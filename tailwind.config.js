@@ -3,7 +3,7 @@ module.exports = {
   content: [
     './*.html',
     './about/*.html',
-    './form-debugger/*.html',
+    './dynamic-debugger/*.html',
     './d365-form-skill/*.html',
     './pattens/*.html',
   ],
