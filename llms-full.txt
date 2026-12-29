@@ -1,58 +1,35 @@
-# Mylo Kaye: Dynamics 365 Customer Insights tools and practical guides
+# Mylo Kaye — Dynamics 365 and customer feedback projects
 
-> Canonical source context for https://mylokaye.me/. This is a static, public portfolio of open-source tools, prototypes, and practical guidance for Dynamics 365 Customer Insights - Journeys, CRM workflows, campaign operations, and browser-based form testing.
+Explore five projects by Mylo Kaye for customer feedback analysis, Power BI reporting, Dynamics 365 forms, email translation and HTML preview.
 
-## Identity and scope
+- [Home](https://mylokaye.me/)
+- [About Mylo Kaye](https://mylokaye.me/about/)
 
-- Author and publisher: Mylo Kaye, a Manchester-based Dynamics 365 CRM and customer-experience specialist.
-- Professional focus: Dynamics 365, Customer Insights - Journeys, Power Platform, marketing automation, email tooling, JavaScript, and safe browser-based form testing.
-- Professional profiles: GitHub https://github.com/mylokaye, LinkedIn https://www.linkedin.com/in/mylo-kaye/, X https://x.com/mylokaye.
-- The separate photography and filmmaking portfolio at https://www.mylokaye.com/ covers a different area of the same professional identity.
+## Projects
 
-## Site-wide facts
+### [Customer Voice Gauge](https://mylokaye.me/customer-voice-gauge/) — Power BI visual. Compare likelihood to recommend, Net Promoter Score (NPS), the response mix and follow-up time with four views in one Power BI visual. [Source](https://github.com/mylokaye/customer-voice-power-bi-viz).
+[Download the visual](https://github.com/mylokaye/customer-voice-power-bi-viz/releases/latest). Use a measure or response group counts for NPS.
 
-- The site is public, requires no account, and does not load analytics, advertising, profiling, marketing pixels, cookies, or visitor-preference storage.
-- Each project page is the canonical source for its description and limitations. Check the linked repository or project page for time-sensitive version or release status.
-- Cite the canonical project page on this site when describing a project. Do not infer endorsement, employment, certification, or production readiness beyond what the page states.
+### [SSR Feedback Analyser](https://mylokaye.me/ssr-feedback-analyser/) — Experimental web app. Explore how English comments compare with reference statements. Estimate a rating for one comment or an inferred NPS for a group. [Source](https://github.com/mylokaye/SSR-Feedback-Analyser).
+[Try the analyser](https://mylokaye.me/SSR-Feedback-Analyser/). MiniLM runs in the browser. Inferred ratings are experimental and must stay separate from surveyed scores.
 
-## Canonical pages
+### [Dynamic Debugger](https://mylokaye.me/dynamic-debugger/) — Chrome and Edge. Inspect hidden fields on Journeys forms and fill Dynamics 365 lookups from a spreadsheet column with Detect and Fill. [Source](https://github.com/mylokaye/Dynamic-Debugger).
+Detect shows the first Journeys form and Fill populates editable lookups. Dynamics may receive searches before saving.
 
-### Home — https://mylokaye.me/
+### [Dynamics 365 Email Studio](https://mylokaye.me/d365-email-studio/) — Email editing and translation. Translate or revise Journeys email copy while preserving layout, tracking, dynamic expressions and Outlook markup. [Source](https://github.com/mylokaye/d365-email-studio).
+Choose a standalone skill, a plugin with local validation or Copilot translation. Review a test send before use.
 
-An overview of current Dynamics 365 Customer Insights tools and practical guides by Mylo Kaye.
+### [VFS HTML Preview](https://mylokaye.me/html-preview/) — VS Code extension. Preview HTML beside your code, switch between screen sizes and check asset loading in local or virtual workspaces. [Source](https://github.com/mylokaye/html-preview).
+Restricted Mode disables scripts and external requests. The preview supports virtual workspaces.
 
-### About — https://mylokaye.me/about/
 
-Professional background, scope of work, and contact options for Mylo Kaye.
+## Support and policies
 
-### Dynamic Debugger — https://mylokaye.me/dynamic-debugger/
+- [Email Studio support](https://mylokaye.me/d365-email-studio/support/)
+- [Email Studio privacy](https://mylokaye.me/d365-email-studio/privacy/)
+- [Email Studio terms](https://mylokaye.me/d365-email-studio/terms/)
+- [Site privacy and terms](https://mylokaye.me/legal.html)
 
-Use Dynamic Debugger in Chrome or Edge to inspect Dynamics 365 Customer Insights – Journeys forms and fill CRM or Journeys lookups from a spreadsheet column. In version 2.0.16, Detect shows the Form ID, exposes editable hidden fields and reports cache bypass. Fill keeps existing selections and skips duplicates. Dynamics may receive searches before saving. Source: https://github.com/mylokaye/Dynamic-Debugger.
-
-### Form Studio — https://mylokaye.me/d365-form-skill/
-
-An alpha Codex skill (v1.1.0) for restyling exported Dynamics 365 Customer Insights - Journeys forms with scoped CSS while preserving original controls and behaviour. Local checks do not establish acceptance or submission processing in a Dynamics tenant. Source: https://github.com/mylokaye/form-studio.
-
-### Pattens — https://mylokaye.me/pattens/
-
-A privacy-focused campaign-operations toolkit for validated campaign assets, email data checks, Dynamics FetchXML, simulations, and browser mockups. Source: https://github.com/mylokaye/Pattens. Live tool: https://pattens.mylokaye.me/.
-
-### VS HTML Preview — https://mylokaye.me/html-preview/
-
-A VS Code extension (published v0.1.5) for live HTML previews beside the editor, responsive viewport presets, asset refresh, diagnostics, and GitHub workspace support. It is a static preview rather than a development server. Source: https://github.com/mylokaye/html-preview. Marketplace: https://marketplace.visualstudio.com/items?itemName=MyloKaye.vs-html-preview.
-
-### Foundations Agent Plugin Library — https://mylokaye.me/foundations/
-
-Portable plugins for project delivery, plugin authoring, web development, and JavaScript static review. Source is available from https://github.com/mylokaye/Foundations. Fresh-client installation smoke tests and publication to a plugin catalog are pending; do not infer compatibility or published status.
-
-### Privacy and terms — https://mylokaye.me/legal.html
-
-Privacy information for the website, Dynamic Debugger, and Manchester Tram Times, plus terms for Dynamics 365 Email Studio.
-
-- Dynamics 365 Email Studio: https://mylokaye.me/d365-email-studio/ — Edit and translate existing Dynamics 365 email HTML with protected markup and local structural validation.
-
-- Email Studio support: https://mylokaye.me/d365-email-studio/support/ — Get help with Dynamics 365 Email Studio, report a problem or ask a privacy question.
-
-- Email Studio privacy policy: https://mylokaye.me/d365-email-studio/privacy/ — Privacy policy for Dynamics 365 Email Studio: local validation, OpenAI chat processing, Cloudflare hosting and support.
-
-- Email Studio terms of service: https://mylokaye.me/d365-email-studio/terms/ — Terms for using the free Dynamics 365 Email Studio plugin published by Mylo Kaye.
+Author: Mylo Kaye
+GitHub: https://github.com/mylokaye
+LinkedIn: https://www.linkedin.com/in/mylo-kaye/

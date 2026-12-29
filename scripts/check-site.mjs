@@ -8,10 +8,9 @@ const pages = [
   "index.html",
   "about/index.html",
   "dynamic-debugger/index.html",
-  "d365-form-skill/index.html",
-  "pattens/index.html",
+  "customer-voice-gauge/index.html",
+  "ssr-feedback-analyser/index.html",
   "html-preview/index.html",
-  "foundations/index.html",
   "legal.html",
   "d365-email-studio/index.html",
   "d365-email-studio/support/index.html",
@@ -23,6 +22,9 @@ const failures = [];
 const canonicalUrls = [];
 
 for (const [file, target] of [
+  ["foundations/index.html", "/#projects"],
+  ["d365-form-skill/index.html", "/#projects"],
+  ["pattens/index.html", "/#projects"],
   ["privacy.html", "/legal.html#privacy"],
   ["form-debugger/index.html", "/dynamic-debugger/"],
 ]) {
@@ -119,14 +121,26 @@ for (const page of pages) {
     }
   }
 
-  const localReferences = matches(html, /(?:href|src)="(\/[^"]+)"/gi).map((match) => match[1]);
+  const localReferences = matches(html, /(?:href|src)="([/#][^"]*)"/gi)
+    .map((match) => match[1].startsWith("#") ? "/" + page + match[1] : match[1]);
   for (const reference of localReferences) {
     const localFile = internalPathToFile(reference);
-    if (!existsSync(join(root, localFile))) fail(page, `broken local reference ${reference}`);
+    const target = join(root, localFile);
+    if (!existsSync(target)) {
+      fail(page, `broken local reference ${reference}`);
+      continue;
+    }
+    const fragment = reference.split("#")[1];
+    if (fragment && !readFileSync(target, "utf8").includes(`id="${fragment}"`)) {
+      fail(page, `missing anchor ${reference}`);
+    }
   }
 }
 
 const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
+for (const [, url] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+  if (!canonicalUrls.includes(url)) fail("sitemap.xml", `unexpected URL ${url}`);
+}
 for (const canonical of canonicalUrls) {
   if (!sitemap.includes(`<loc>${canonical}</loc>`)) fail("sitemap.xml", `missing ${canonical}`);
 }

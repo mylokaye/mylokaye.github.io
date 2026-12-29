@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
-  <title id="title">Mylo Kaye — Dynamics 365 Customer Insights tools</title>
-  <desc id="description">Social sharing artwork for Mylo Kaye's portfolio of Dynamics 365 Customer Insights tools and practical guides.</desc>
+  <title id="title">Mylo Kaye — Dynamics 365 Customer feedback tools</title>
+  <desc id="description">Social sharing artwork for Mylo Kaye's portfolio of Dynamics 365 Customer feedback tools and practical guides.</desc>
   <defs>
     <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#030711" stop-opacity="0.98"/>
@@ -29,15 +29,15 @@
     </g>
 
     <rect x="72" y="183" width="218" height="38" rx="19" fill="#083344" stroke="#22d3ee" stroke-opacity="0.72"/>
-    <text x="181" y="208" fill="#a5f3fc" font-size="16" font-weight="750" text-anchor="middle" letter-spacing="1.5">OPEN-SOURCE TOOLS</text>
+    <text x="181" y="208" fill="#a5f3fc" font-size="16" font-weight="750" text-anchor="middle" letter-spacing="1.5">PROJECTS</text>
 
     <text x="72" y="303" fill="#f8fafc" font-size="65" font-weight="800" letter-spacing="-1.7">Dynamics 365</text>
-    <text x="72" y="375" fill="#f8fafc" font-size="65" font-weight="800" letter-spacing="-1.7">Customer Insights</text>
+    <text x="72" y="375" fill="#f8fafc" font-size="65" font-weight="800" letter-spacing="-1.7">Customer feedback</text>
     <rect x="72" y="408" width="532" height="6" rx="3" fill="url(#rule)"/>
 
-    <text x="72" y="472" fill="#cbd5e1" font-size="27" font-weight="500">Tools and practical guides for forms,</text>
-    <text x="72" y="510" fill="#cbd5e1" font-size="27" font-weight="500">testing and campaign operations.</text>
+    <text x="72" y="472" fill="#cbd5e1" font-size="27" font-weight="500">Projects for feedback analysis, forms,</text>
+    <text x="72" y="510" fill="#cbd5e1" font-size="27" font-weight="500">email translation and HTML preview.</text>
 
-    <text x="72" y="575" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="0.7">FORM DEBUGGING  •  CAMPAIGN OPERATIONS  •  SAFE WORKFLOWS</text>
+    <text x="72" y="575" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="0.7">POWER BI  •  CUSTOMER INSIGHTS  •  VS CODE</text>
   </g>
 </svg>

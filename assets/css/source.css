@@ -54,11 +54,6 @@ body::before {
   outline-offset: 3px;
 }
 
-.project-card-external-link {
-  position: relative;
-  z-index: 1;
-}
-
 .project-card:hover {
   transform: translateY(-4px);
   border-color: rgba(103, 232, 249, 0.46);

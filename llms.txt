@@ -1,37 +1,26 @@
-# Mylo Kaye — Dynamics 365 Customer Insights tools
+# Mylo Kaye — Dynamics 365 and customer feedback projects
 
-> A curated portfolio of open-source tools, prototypes and practical guidance for Dynamics 365 Customer Insights, forms and campaign operations.
+Explore five projects by Mylo Kaye for customer feedback analysis, Power BI reporting, Dynamics 365 forms, email translation and HTML preview.
 
-Canonical site: https://mylokaye.me/
+- [Home](https://mylokaye.me/)
+- [About Mylo Kaye](https://mylokaye.me/about/)
+
+## Projects
+
+- [Customer Voice Gauge](https://mylokaye.me/customer-voice-gauge/) — Power BI visual. Compare likelihood to recommend, Net Promoter Score (NPS), the response mix and follow-up time with four views in one Power BI visual. [Source](https://github.com/mylokaye/customer-voice-power-bi-viz).
+- [SSR Feedback Analyser](https://mylokaye.me/ssr-feedback-analyser/) — Experimental web app. Explore how English comments compare with reference statements. Estimate a rating for one comment or an inferred NPS for a group. [Source](https://github.com/mylokaye/SSR-Feedback-Analyser).
+- [Dynamic Debugger](https://mylokaye.me/dynamic-debugger/) — Chrome and Edge. Inspect hidden fields on Journeys forms and fill Dynamics 365 lookups from a spreadsheet column with Detect and Fill. [Source](https://github.com/mylokaye/Dynamic-Debugger).
+- [Dynamics 365 Email Studio](https://mylokaye.me/d365-email-studio/) — Email editing and translation. Translate or revise Journeys email copy while preserving layout, tracking, dynamic expressions and Outlook markup. [Source](https://github.com/mylokaye/d365-email-studio).
+- [VFS HTML Preview](https://mylokaye.me/html-preview/) — VS Code extension. Preview HTML beside your code, switch between screen sizes and check asset loading in local or virtual workspaces. [Source](https://github.com/mylokaye/html-preview).
+
+## Support and policies
+
+- [Email Studio support](https://mylokaye.me/d365-email-studio/support/)
+- [Email Studio privacy](https://mylokaye.me/d365-email-studio/privacy/)
+- [Email Studio terms](https://mylokaye.me/d365-email-studio/terms/)
+- [Site privacy and terms](https://mylokaye.me/legal.html)
+
 Author: Mylo Kaye
 GitHub: https://github.com/mylokaye
 LinkedIn: https://www.linkedin.com/in/mylo-kaye/
 Full site context: https://mylokaye.me/llms-full.txt
-
-## Primary pages
-
-- [Home](https://mylokaye.me/): Overview of current Dynamics 365 and customer-experience projects.
-- [About Mylo Kaye](https://mylokaye.me/about/): Professional focus, working approach and contact links.
-- [Dynamic Debugger](https://mylokaye.me/dynamic-debugger/): Free Chrome and Edge extension. Detect inspects Journeys forms and Fill populates Dynamics lookups from pasted names. Version 2.0.16.
-- [Form Studio](https://mylokaye.me/d365-form-skill/): Alpha Codex skill for restyling exported Dynamics 365 Customer Insights - Journeys forms while preserving original fields and behaviour. Current documented version: 1.1.0.
-- [Pattens](https://mylokaye.me/pattens/): Privacy-focused campaign-operations toolkit for planning, naming and UTM workflows.
-- [VS HTML Preview](https://mylokaye.me/html-preview/): VS Code extension for live HTML previews with responsive viewports, asset refresh, diagnostics, and GitHub workspace support. Current published version: 0.1.5. [Marketplace](https://marketplace.visualstudio.com/items?itemName=MyloKaye.vs-html-preview) · [Source](https://github.com/mylokaye/html-preview).
-- [Foundations Agent Plugin Library](https://mylokaye.me/foundations/): Portable plugins for project delivery, plugin authoring, web development, and JavaScript static review. Fresh-client installation checks and catalog publication are pending. [Source](https://github.com/mylokaye/Foundations).
-- [Privacy and terms](https://mylokaye.me/legal.html): Website, Dynamic Debugger, and Manchester Tram Times privacy information; Email Studio terms.
-
-## Source repositories and live tools
-
-- Dynamic Debugger source: https://github.com/mylokaye/Dynamic-Debugger
-- Form Studio source: https://github.com/mylokaye/form-studio
-- Pattens source: https://github.com/mylokaye/Pattens
-- Pattens live tool: https://pattens.mylokaye.me/
-- VS HTML Preview source: https://github.com/mylokaye/html-preview
-- VS HTML Preview project page: https://mylokaye.me/html-preview/
-- VS HTML Preview Marketplace: https://marketplace.visualstudio.com/items?itemName=MyloKaye.vs-html-preview
-- Foundations source: https://github.com/mylokaye/Foundations
-
-## Use and attribution
-
-- Prefer the canonical project page above when citing a project.
-- Treat status and version labels as time-sensitive; verify them against the linked project page or repository.
-- Do not imply endorsement, employment, certification or production readiness beyond what the relevant page states.

@@ -4,8 +4,10 @@ module.exports = {
     './*.html',
     './about/*.html',
     './dynamic-debugger/*.html',
-    './d365-form-skill/*.html',
-    './pattens/*.html',
+    './customer-voice-gauge/*.html',
+    './ssr-feedback-analyser/*.html',
+    './html-preview/*.html',
+    './d365-email-studio/**/*.html',
   ],
   theme: {
     extend: {

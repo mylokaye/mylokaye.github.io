@@ -57,7 +57,7 @@
             "description": "Use Dynamic Debugger in Chrome or Edge to inspect Dynamics 365 Customer Insights – Journeys forms and fill CRM or Journeys lookups from a spreadsheet column.",
             "isPartOf": { "@id": "https://mylokaye.me/#website" },
             "mainEntity": { "@id": "https://mylokaye.me/dynamic-debugger/#software" },
-            "dateModified": "2026-12-14",
+            "dateModified": "2026-12-29",
             "breadcrumb": {
               "@type": "BreadcrumbList",
               "itemListElement": [
@@ -79,7 +79,7 @@
             "isAccessibleForFree": true,
             "offers": { "@type": "Offer", "price": 0 },
             "downloadUrl": [
-              "https://chromewebstore.google.com/detail/dynamics-365-form-debugge/kdhnliicfgopcijgepghgohnhafphohf",
+              "https://chromewebstore.google.com/detail/dynamic-debugger/kdhnliicfgopcijgepghgohnhafphohf",
               "https://microsoftedge.microsoft.com/addons/detail/dynamics-365-form-debugge/ceoaoafhphcpdokfdfkiilmndbepbbec"
             ],
             "sameAs": "https://github.com/mylokaye/Dynamic-Debugger",
@@ -94,10 +94,10 @@
     <main class="relative z-10 mx-auto flex min-h-screen max-w-[1120px] flex-col gap-8 px-5 py-7 lg:px-10">
       <nav class="sticky top-4 z-50 flex flex-col gap-4 rounded-lg border border-white/10 bg-[#0b1020]/95 p-3 shadow-sm backdrop-blur-[18px] sm:flex-row sm:items-center sm:justify-between" aria-label="Primary navigation">
         <a href="/" class="focus-ring inline-flex items-center gap-3 rounded-md" aria-label="Mylo Kaye home"><img src="/assets/img/logos/logo.png" width="1038" height="269" alt="Mylo Kaye" class="h-10 w-auto"></a>
-        <div class="flex flex-wrap items-center gap-2"><a class="focus-ring rounded-md px-3 py-2 text-sm font-bold text-muted transition hover:bg-white/10 hover:text-white" href="/#projects">All tools</a><a class="focus-ring rounded-md px-3 py-2 text-sm font-bold text-muted transition hover:bg-white/10 hover:text-white" href="/about/">About</a><a class="focus-ring inline-flex h-10 items-center justify-center rounded-lg border border-accent bg-accent px-4 text-sm font-bold text-[#061014] shadow-control transition hover:bg-cyan-200" href="https://chromewebstore.google.com/detail/dynamics-365-form-debugge/kdhnliicfgopcijgepghgohnhafphohf" target="_blank" rel="noopener noreferrer">Install for Chrome</a></div>
+        <div class="flex flex-wrap items-center gap-2"><a class="focus-ring rounded-md px-3 py-2 text-sm font-bold text-muted transition hover:bg-white/10 hover:text-white" href="/#projects">Projects</a><a class="focus-ring rounded-md px-3 py-2 text-sm font-bold text-muted transition hover:bg-white/10 hover:text-white" href="/about/">About</a><a class="focus-ring inline-flex h-10 items-center justify-center rounded-lg border border-accent bg-accent px-4 text-sm font-bold text-[#061014] shadow-control transition hover:bg-cyan-200" href="https://chromewebstore.google.com/detail/dynamic-debugger/kdhnliicfgopcijgepghgohnhafphohf" target="_blank" rel="noopener noreferrer">Install for Chrome</a></div>
       </nav>
 
-      <nav class="font-mono text-xs font-semibold text-muted" aria-label="Breadcrumb"><a class="hover:text-accent" href="/">Home</a><span aria-hidden="true"> / </span><span class="text-white">Dynamic Debugger</span></nav>
+      <nav class="font-mono text-xs font-semibold text-muted" aria-label="Breadcrumb"><ol class="flex flex-wrap gap-2"><li><a class="hover:text-accent" href="/">Home</a></li><li><span aria-hidden="true">/ </span><a class="text-white" href="/dynamic-debugger/" aria-current="page">Dynamic Debugger</a></li></ol></nav>
 
       <header class="grid items-center gap-6 pt-8 lg:grid-cols-2">
         <div>
@@ -109,7 +109,7 @@
       </header>
 
       <div class="grid gap-3 sm:grid-cols-3">
-        <a class="focus-ring flex min-h-12 items-center justify-center rounded-lg border border-accent bg-accent px-4 py-3 text-center text-sm font-extrabold text-[#061014] shadow-control transition hover:bg-cyan-200" href="https://chromewebstore.google.com/detail/dynamics-365-form-debugge/kdhnliicfgopcijgepghgohnhafphohf" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+        <a class="focus-ring flex min-h-12 items-center justify-center rounded-lg border border-accent bg-accent px-4 py-3 text-center text-sm font-extrabold text-[#061014] shadow-control transition hover:bg-cyan-200" href="https://chromewebstore.google.com/detail/dynamic-debugger/kdhnliicfgopcijgepghgohnhafphohf" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
         <a class="focus-ring flex min-h-12 items-center justify-center rounded-lg border border-line bg-white/10 px-4 py-3 text-center text-sm font-extrabold text-white transition hover:border-accent hover:text-accent" href="https://microsoftedge.microsoft.com/addons/detail/dynamics-365-form-debugge/ceoaoafhphcpdokfdfkiilmndbepbbec" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons</a>
         <a class="focus-ring flex min-h-12 items-center justify-center rounded-lg border border-line bg-white/10 px-4 py-3 text-center text-sm font-extrabold text-white transition hover:border-accent hover:text-accent" href="https://github.com/mylokaye/Dynamic-Debugger" target="_blank" rel="noopener noreferrer">View source on GitHub</a>
       </div>
@@ -143,8 +143,8 @@
         <p>Mylo Kaye publishes Dynamic Debugger under the Apache 2.0 licence. The extension is independent of Microsoft and Google.</p>
       </article>
 
-      <section class="grid gap-4 md:grid-cols-2">
-        <a class="project-card rounded-lg border border-white/15 bg-panel p-5 shadow-soft" href="/d365-form-skill/"><p class="font-mono text-xs font-semibold uppercase text-accent">Related reference</p><h2 class="mt-2 text-xl font-extrabold text-white">Form Studio</h2><p class="mt-2 text-sm leading-6 text-slate-300">Restyle exported forms with scoped CSS while preserving generated structure and behaviour.</p></a>
+      <section aria-label="Related project">
+        <a class="project-card block rounded-lg border border-white/15 bg-panel p-5 shadow-soft" href="/d365-email-studio/"><p class="font-mono text-xs font-semibold uppercase text-accent">Related project</p><h2 class="mt-2 text-xl font-extrabold text-white">Dynamics 365 Email Studio</h2><p class="mt-2 text-sm leading-6 text-slate-300">Translate or revise Journeys email copy while preserving layout, tracking, dynamic expressions and Outlook markup.</p></a>
       </section>
 
       <footer class="mt-auto rounded-lg border border-white/10 bg-white/[0.04] px-4 py-4 text-sm text-slate-300 shadow-sm backdrop-blur-[18px]">
