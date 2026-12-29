@@ -1,16 +1,15 @@
 # mylokaye.me
 
-Explore five projects by Mylo Kaye for customer feedback analysis, Power BI reporting, Dynamics 365 forms, email translation and HTML preview.
+Explore four projects by Mylo Kaye for customer feedback analysis, Power BI reporting, Dynamics 365 forms and HTML preview.
 
 ## Projects
 
 - [Customer Voice Gauge](/customer-voice-gauge/) — Power BI visual
 - [SSR Feedback Analyser](/ssr-feedback-analyser/) — Experimental web app
 - [Dynamic Debugger](/dynamic-debugger/) — Chrome and Edge
-- [Dynamics 365 Email Studio](/d365-email-studio/) — Email editing and translation
 - [VFS HTML Preview](/html-preview/) — VS Code extension
 
-The previous project URLs redirect to the project list. Email Studio includes support, privacy and terms pages.
+The previous project URLs redirect to the project list.
 
 ## Privacy
 

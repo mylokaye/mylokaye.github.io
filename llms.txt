@@ -1,6 +1,6 @@
 # Mylo Kaye — Dynamics 365 and customer feedback projects
 
-Explore five projects by Mylo Kaye for customer feedback analysis, Power BI reporting, Dynamics 365 forms, email translation and HTML preview.
+Explore four projects by Mylo Kaye for customer feedback analysis, Power BI reporting, Dynamics 365 forms and HTML preview.
 
 - [Home](https://mylokaye.me/)
 - [About Mylo Kaye](https://mylokaye.me/about/)
@@ -10,14 +10,10 @@ Explore five projects by Mylo Kaye for customer feedback analysis, Power BI repo
 - [Customer Voice Gauge](https://mylokaye.me/customer-voice-gauge/) — Power BI visual. Compare likelihood to recommend, Net Promoter Score (NPS), the response mix and follow-up time with four views in one Power BI visual. [Source](https://github.com/mylokaye/customer-voice-power-bi-viz).
 - [SSR Feedback Analyser](https://mylokaye.me/ssr-feedback-analyser/) — Experimental web app. Explore how English comments compare with reference statements. Estimate a rating for one comment or an inferred NPS for a group. [Source](https://github.com/mylokaye/SSR-Feedback-Analyser).
 - [Dynamic Debugger](https://mylokaye.me/dynamic-debugger/) — Chrome and Edge. Inspect hidden fields on Journeys forms and fill Dynamics 365 lookups from a spreadsheet column with Detect and Fill. [Source](https://github.com/mylokaye/Dynamic-Debugger).
-- [Dynamics 365 Email Studio](https://mylokaye.me/d365-email-studio/) — Email editing and translation. Translate or revise Journeys email copy while preserving layout, tracking, dynamic expressions and Outlook markup. [Source](https://github.com/mylokaye/d365-email-studio).
 - [VFS HTML Preview](https://mylokaye.me/html-preview/) — VS Code extension. Preview HTML beside your code, switch between screen sizes and check asset loading in local or virtual workspaces. [Source](https://github.com/mylokaye/html-preview).
 
-## Support and policies
+## Privacy
 
-- [Email Studio support](https://mylokaye.me/d365-email-studio/support/)
-- [Email Studio privacy](https://mylokaye.me/d365-email-studio/privacy/)
-- [Email Studio terms](https://mylokaye.me/d365-email-studio/terms/)
 - [Site privacy and terms](https://mylokaye.me/legal.html)
 
 Author: Mylo Kaye

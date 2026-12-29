@@ -12,7 +12,8 @@ const pages = [
   "ssr-feedback-analyser/index.html",
   "html-preview/index.html",
   "legal.html",
-  "d365-email-studio/index.html",
+];
+const unlistedPages = [
   "d365-email-studio/support/index.html",
   "d365-email-studio/privacy/index.html",
   "d365-email-studio/terms/index.html",
@@ -22,6 +23,7 @@ const failures = [];
 const canonicalUrls = [];
 
 for (const [file, target] of [
+  ["d365-email-studio/index.html", "/#projects"],
   ["foundations/index.html", "/#projects"],
   ["d365-form-skill/index.html", "/#projects"],
   ["pattens/index.html", "/#projects"],
@@ -60,7 +62,8 @@ function internalPathToFile(pathname) {
   return cleanPath.slice(1);
 }
 
-for (const page of pages) {
+for (const page of [...pages, ...unlistedPages]) {
+  const unlisted = unlistedPages.includes(page);
   const absolutePage = join(root, page);
   const html = readFileSync(absolutePage, "utf8");
 
@@ -70,8 +73,8 @@ for (const page of pages) {
   if (!/<meta\s+name="color-scheme"\s+content="dark"/i.test(html)) fail(page, "missing dark color-scheme metadata");
   if (!/<meta\s+name="referrer"\s+content="strict-origin-when-cross-origin"/i.test(html)) fail(page, "missing strict referrer policy metadata");
   const robots = html.match(/<meta\s+name="robots"\s+content="([^"]+)"/i)?.[1] ?? "";
-  for (const directive of ["index", "follow", "max-image-preview:large", "max-snippet:-1", "max-video-preview:-1"]) {
-    if (!robots.includes(directive)) fail(page, `missing robots directive ${directive}`);
+  for (const directive of [unlisted ? "noindex" : "index", "follow", "max-image-preview:large", "max-snippet:-1", "max-video-preview:-1"]) {
+    if (!robots.split(/,\s*/).includes(directive)) fail(page, `missing robots directive ${directive}`);
   }
   if (matches(html, /<h1(?:\s|>)/gi).length !== 1) fail(page, "must have exactly one h1");
   if (!/href="\/assets\/css\/site\.css"/i.test(html)) fail(page, "missing compiled site stylesheet");
@@ -89,7 +92,7 @@ for (const page of pages) {
   const canonical = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i)?.[1];
   if (!canonical?.startsWith(`${origin}/`)) {
     fail(page, "missing or invalid canonical URL");
-  } else {
+  } else if (!unlisted) {
     canonicalUrls.push(canonical);
   }
 
@@ -156,7 +159,7 @@ const repositoryText = [
   readFileSync(join(root, "llms.txt"), "utf8"),
   llmsFull,
 ].join("\n");
-for (const retiredName of ["D365-CIJ-Form-Debugger", "Form-Debugger-D365", "Form Debugger", "/form-debugger/", "Pattens-basic", "forms-v2"]) {
+for (const retiredName of ["Email Studio", "/d365-email-studio/", "D365-CIJ-Form-Debugger", "Form-Debugger-D365", "Form Debugger", "/form-debugger/", "Pattens-basic", "forms-v2"]) {
   if (repositoryText.includes(retiredName)) fail("site content", `contains retired project reference ${retiredName}`);
 }
 
